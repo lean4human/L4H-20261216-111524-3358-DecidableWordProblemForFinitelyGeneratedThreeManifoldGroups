@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "If no finite tuple generates the group, no witness to the bad predicate exists and the assertion holds vacuously.",
+      "clause": "dimension",
+      "conclusion": "The model has three real coordinates and the first is constrained to be nonnegative. Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "definitions": "The model has three real coordinates and the first is constrained to be nonnegative.",
+      "dependencies": "Apply the compact core theorem to the basepoint component. Residual finiteness and finite presentation allow parallel searches for a triviality proof and a separating finite quotient. Fixed words translate between finite generating tuples.",
+      "hypotheses": "The Hausdorff and second countability assumptions combine with open half space charts, permitting noncompact components and boundary.",
+      "nonvacuity": "A solid torus supplies a boundary example with infinite cyclic group and a finite generating tuple.",
+      "quantifiers": "Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "scope_and_credit": "The survey 1205.0202v3 gives the core in C.4, residual finiteness in C.25 and decidability in C.27. A.22 identifies the finite presentation convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If no finite tuple generates the group, no witness to the bad predicate exists and the assertion holds vacuously.",
+      "clause": "charts",
+      "conclusion": "An open subset of the half space serves as chart range even at a boundary point. Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "definitions": "An open subset of the half space serves as chart range even at a boundary point.",
+      "dependencies": "Apply the compact core theorem to the basepoint component. Residual finiteness and finite presentation allow parallel searches for a triviality proof and a separating finite quotient. Fixed words translate between finite generating tuples.",
+      "hypotheses": "The Hausdorff and second countability assumptions combine with open half space charts, permitting noncompact components and boundary.",
+      "nonvacuity": "A solid torus supplies a boundary example with infinite cyclic group and a finite generating tuple.",
+      "quantifiers": "Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "scope_and_credit": "The survey 1205.0202v3 gives the core in C.4, residual finiteness in C.25 and decidability in C.27. A.22 identifies the finite presentation convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If no finite tuple generates the group, no witness to the bad predicate exists and the assertion holds vacuously.",
+      "clause": "group",
+      "conclusion": "The based fundamental group automatically restricts attention to one path component. Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "definitions": "The based fundamental group automatically restricts attention to one path component.",
+      "dependencies": "Apply the compact core theorem to the basepoint component. Residual finiteness and finite presentation allow parallel searches for a triviality proof and a separating finite quotient. Fixed words translate between finite generating tuples.",
+      "hypotheses": "The Hausdorff and second countability assumptions combine with open half space charts, permitting noncompact components and boundary.",
+      "nonvacuity": "A solid torus supplies a boundary example with infinite cyclic group and a finite generating tuple.",
+      "quantifiers": "Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "scope_and_credit": "The survey 1205.0202v3 gives the core in C.4, residual finiteness in C.25 and decidability in C.27. A.22 identifies the finite presentation convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If no finite tuple generates the group, no witness to the bad predicate exists and the assertion holds vacuously.",
+      "clause": "solvable",
+      "conclusion": "Negating existence of an undecidable generating tuple requires solvability for each such tuple. Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "definitions": "Negating existence of an undecidable generating tuple requires solvability for each such tuple.",
+      "dependencies": "Apply the compact core theorem to the basepoint component. Residual finiteness and finite presentation allow parallel searches for a triviality proof and a separating finite quotient. Fixed words translate between finite generating tuples.",
+      "hypotheses": "The Hausdorff and second countability assumptions combine with open half space charts, permitting noncompact components and boundary.",
+      "nonvacuity": "A solid torus supplies a boundary example with infinite cyclic group and a finite generating tuple.",
+      "quantifiers": "Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "scope_and_credit": "The survey 1205.0202v3 gives the core in C.4, residual finiteness in C.25 and decidability in C.27. A.22 identifies the finite presentation convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If no finite tuple generates the group, no witness to the bad predicate exists and the assertion holds vacuously.",
+      "clause": "generating",
+      "conclusion": "Surjectivity of evaluation on lists of signed letters is precisely group generation. Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "definitions": "Surjectivity of evaluation on lists of signed letters is precisely group generation.",
+      "dependencies": "Apply the compact core theorem to the basepoint component. Residual finiteness and finite presentation allow parallel searches for a triviality proof and a separating finite quotient. Fixed words translate between finite generating tuples.",
+      "hypotheses": "The Hausdorff and second countability assumptions combine with open half space charts, permitting noncompact components and boundary.",
+      "nonvacuity": "A solid torus supplies a boundary example with infinite cyclic group and a finite generating tuple.",
+      "quantifiers": "Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple.",
+      "scope_and_credit": "The survey 1205.0202v3 gives the core in C.4, residual finiteness in C.25 and decidability in C.27. A.22 identifies the finite presentation convention.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8b6fedc9ab35457aca2cace5b2c3317b23eaeb68568103965e639823b45cf0ff",
+  "repository": "lean4human/L4H-20261216-111524-3358-DecidableWordProblemForFinitelyGeneratedThreeManifoldGroups",
+  "reviewer_operation": "site-review-ho4YHuFY7eYUzmJJg9swY1hzBg08xPzZMv90DLYgnCw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each manifold and each basepoint are quantified separately. The decision algorithm can depend on the generating tuple. The Hausdorff and second countability assumptions combine with open half space charts, permitting noncompact components and boundary. Apply the compact core theorem to the basepoint component. Residual finiteness and finite presentation allow parallel searches for a triviality proof and a separating finite quotient. Fixed words translate between finite generating tuples. The survey 1205.0202v3 gives the core in C.4, residual finiteness in C.25 and decidability in C.27. A.22 identifies the finite presentation convention.",
+  "source_digest": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f",
+  "target_id": "proposition"
+}

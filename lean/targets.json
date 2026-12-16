@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3f54f51e844bef5902c010ba65b27c45df43bc0d8c11c25c89cafe5591f5b6e8",
-      "source": {
-        "revision": "c75accaae7f09cc4b9cb82fb3bf8299610a9afdc",
-        "path": "README.md",
-        "sha256": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f",
-        "authors": [
-          "Open Problem Garden (rybu)"
-        ],
-        "locator": "Open Problem Garden, node 37237, Discussion, arbitrary three-manifold groups",
-        "prior_credit": "The Garden states the three-manifold result. Aschenbrenner, Friedl and Wilton give the compact core, residual finiteness and decision results."
-      },
       "reading": {
         "en": {
           "statement": "For a three-manifold, possibly with boundary or noncompact, the word problem of the fundamental group at any basepoint is decidable for every finite generating tuple.",
@@ -35,7 +23,43 @@
           "title": "有限生成三维流形群的字问题可解",
           "value": "三维流形的有限生成基本群无法提供四维主问所需的例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Use the component of the basepoint. Manifolds with no boundary have charts in the interior of the half-space. No solvability assertion for an infinite generating alphabet is intended.",
+        "correspondence": {
+          "conclusion": "Every finite generating tuple has a computable identity test.",
+          "correspondence": "Negating the existence of a finite generating tuple with a noncomputable identity test asserts the result for every finite generating tuple. The translations between finite generating tuples are fixed finite lists of substitution words.",
+          "definitions": "The signed letters refer to a finite tuple of group elements. List product evaluates a word, with the empty word evaluating to one. Surjectivity of word evaluation ensures generation. A total decision procedure must recognize exactly the words evaluating to one.",
+          "hypotheses": "Use Hausdorff second-countable manifolds with charts in a closed half-space. Decidability is asserted separately for each finite generating tuple.",
+          "reviewer": "site-review-ho4YHuFY7eYUzmJJg9swY1hzBg08xPzZMv90DLYgnCw",
+          "scope": "Scott's core theorem supplies a compact submanifold with the same group when the group is finitely generated. Compact three-manifold groups are finitely presented and residually finite. Enumerating proofs of triviality and finite quotients detecting nontriviality in parallel decides each word.",
+          "source_statement": "For a three-manifold, possibly with boundary or noncompact, the word problem of the fundamental group at any basepoint is decidable for every finite generating tuple."
+        },
+        "dependencies": "Mathlib fundamental groups and computable predicates on lists of finite indices with signs. Use charts homeomorphic to open subsets of the closed half-space.",
+        "domains": "Use Hausdorff second-countable manifolds with charts in a closed half-space. Decidability is asserted separately for each finite generating tuple.",
+        "evidence": {
+          "audit_sha256": "df34210c0913f302de5aaeb1625dc5ca688cab2a8a1e93020064cd82abe1b821",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8b6fedc9ab35457aca2cace5b2c3317b23eaeb68568103965e639823b45cf0ff"
+        },
+        "nonvacuity": "A solid torus has infinite cyclic fundamental group. Its identity test is the zero exponent sum test.",
+        "preparer": "site-publication-c75accaae7f09cc4b9cb82fb3bf8299610a9afdc",
+        "reviewer": "site-review-ho4YHuFY7eYUzmJJg9swY1hzBg08xPzZMv90DLYgnCw",
+        "source_sha256": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f",
+        "target_digest": "3f54f51e844bef5902c010ba65b27c45df43bc0d8c11c25c89cafe5591f5b6e8"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37237, Discussion, arbitrary three-manifold groups",
+        "path": "README.md",
+        "prior_credit": "The Garden states the three-manifold result. Aschenbrenner, Friedl and Wilton give the compact core, residual finiteness and decision results.",
+        "revision": "c75accaae7f09cc4b9cb82fb3bf8299610a9afdc",
+        "sha256": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f"
+      },
+      "state": "ready",
+      "target_digest": "3f54f51e844bef5902c010ba65b27c45df43bc0d8c11c25c89cafe5591f5b6e8"
     }
   }
 }
