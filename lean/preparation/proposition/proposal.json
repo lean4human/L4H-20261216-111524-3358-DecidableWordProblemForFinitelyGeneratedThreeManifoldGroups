@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$ 3 $",
+      "id": "dimension",
+      "lean_fragment": "EuclideanSpace ℝ (Fin 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "manifold",
+      "id": "charts",
+      "lean_fragment": "Nonempty (U ≃ₜ V)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "manifold groups",
+      "id": "group",
+      "lean_fragment": "FundamentalGroup M x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "solvable word problems",
+      "id": "solvable",
+      "lean_fragment": "¬ bad37237 (FundamentalGroup M x)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "word problems",
+      "id": "generating",
+      "lean_fragment": "∀ g : G, ∃ w, eval37237 s w = g",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c75accaae7f09cc4b9cb82fb3bf8299610a9afdc",
+  "reading": {
+    "en": {
+      "contribution": "A finitely generated fundamental group in dimension three cannot supply the example sought in dimension four.",
+      "credit": "The Garden states the three-manifold result. Aschenbrenner, Friedl and Wilton give the compact core, residual finiteness and decision results.",
+      "motivation": "Compact cores extend the argument to noncompact manifolds.",
+      "statement": "For a three-manifold, possibly with boundary or noncompact, the word problem of the fundamental group at any basepoint is decidable for every finite generating tuple.",
+      "title": "Solvable word problem for finitely generated three-manifold groups"
+    },
+    "zh": {
+      "contribution": "三维流形的有限生成基本群无法提供四维主问所需的例子。",
+      "credit": "题库列出三维流形群的结论。Aschenbrenner、Friedl 和 Wilton 的综述给出紧核心、剩余有限性和可判定性依据。",
+      "motivation": "紧核心使论证也能用于非紧流形。",
+      "statement": "对任意三维流形和其中任一基点，若基本群有有限生成元组，则对每个这样的生成元组，字问题都可判定。流形可以带边，也可以非紧。",
+      "title": "有限生成三维流形群的字问题可解"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-111524-3358-DecidableWordProblemForFinitelyGeneratedThreeManifoldGroups",
+  "review_scope": {
+    "boundary_cases": "Use the component of the basepoint. Manifolds with no boundary have charts in the interior of the half-space. No solvability assertion for an infinite generating alphabet is intended.",
+    "correspondence": {
+      "conclusion": "Every finite generating tuple has a computable identity test.",
+      "correspondence": "Negating the existence of a finite generating tuple with a noncomputable identity test asserts the result for every finite generating tuple. The translations between finite generating tuples are fixed finite lists of substitution words.",
+      "definitions": "The signed letters refer to a finite tuple of group elements. List product evaluates a word, with the empty word evaluating to one. Surjectivity of word evaluation ensures generation. A total decision procedure must recognize exactly the words evaluating to one.",
+      "hypotheses": "Use Hausdorff second-countable manifolds with charts in a closed half-space. Decidability is asserted separately for each finite generating tuple.",
+      "reviewer": "site-review-ho4YHuFY7eYUzmJJg9swY1hzBg08xPzZMv90DLYgnCw",
+      "scope": "Scott's core theorem supplies a compact submanifold with the same group when the group is finitely generated. Compact three-manifold groups are finitely presented and residually finite. Enumerating proofs of triviality and finite quotients detecting nontriviality in parallel decides each word.",
+      "source_statement": "For a three-manifold, possibly with boundary or noncompact, the word problem of the fundamental group at any basepoint is decidable for every finite generating tuple."
+    },
+    "dependencies": "Mathlib fundamental groups and computable predicates on lists of finite indices with signs. Use charts homeomorphic to open subsets of the closed half-space.",
+    "domains": "Use Hausdorff second-countable manifolds with charts in a closed half-space. Decidability is asserted separately for each finite generating tuple.",
+    "nonvacuity": "A solid torus has infinite cyclic fundamental group. Its identity test is the zero exponent sum test.",
+    "preparer": "site-publication-c75accaae7f09cc4b9cb82fb3bf8299610a9afdc",
+    "reviewer": "site-review-ho4YHuFY7eYUzmJJg9swY1hzBg08xPzZMv90DLYgnCw",
+    "source_sha256": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f",
+    "target_digest": "3f54f51e844bef5902c010ba65b27c45df43bc0d8c11c25c89cafe5591f5b6e8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (rybu)"
+    ],
+    "locator": "Open Problem Garden, node 37237, Discussion, arbitrary three-manifold groups",
+    "path": "README.md",
+    "prior_credit": "The Garden states the three-manifold result. Aschenbrenner, Friedl and Wilton give the compact core, residual finiteness and decision results.",
+    "revision": "c75accaae7f09cc4b9cb82fb3bf8299610a9afdc",
+    "sha256": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f"
+  },
+  "source_digest": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f",
+  "sources": {
+    "README.md": {
+      "sha256": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup\nimport Mathlib.Computability.RE\n\ndef eval37237 {G : Type} [Group G] {k : ℕ} (s : Fin k → G)\n    (w : List (Fin k × Bool)) : G :=\n  (w.map fun i => if i.2 then s i.1 else (s i.1)⁻¹).prod\n\ndef bad37237 (G : Type) [Group G] : Prop :=\n  ∃ (k : ℕ) (s : Fin k → G),\n    (∀ g : G, ∃ w, eval37237 s w = g) ∧\n    ¬ ComputablePred (fun w => eval37237 s w = 1)\n\nabbrev Half37237 := {x : EuclideanSpace ℝ (Fin 3) // 0 ≤ x 0}\n\ndef charts37237 (M : Type) [TopologicalSpace M] : Prop :=\n  ∀ p : M, ∃ U : Set M, IsOpen U ∧ p ∈ U ∧\n    ∃ V : Set Half37237, IsOpen V ∧ Nonempty (U ≃ₜ V)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (M : Type) [TopologicalSpace M] [T2Space M]\n    [SecondCountableTopology M], charts37237 M →\n    ∀ x : M, ¬ bad37237 (FundamentalGroup M x)",
+    "state": "preparing",
+    "target_digest": "3f54f51e844bef5902c010ba65b27c45df43bc0d8c11c25c89cafe5591f5b6e8"
+  },
+  "target_id": "proposition"
+}
