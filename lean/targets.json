@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-111524-3358-DecidableWordProblemForFinitelyGeneratedThreeManifoldGroups",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3f54f51e844bef5902c010ba65b27c45df43bc0d8c11c25c89cafe5591f5b6e8",
+      "source": {
+        "revision": "c75accaae7f09cc4b9cb82fb3bf8299610a9afdc",
+        "path": "README.md",
+        "sha256": "fffb1b5ab4641478d0e86425a20eadba5a2a769de3f242993a13dca046b4a17f",
+        "authors": [
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37237, Discussion, arbitrary three-manifold groups",
+        "prior_credit": "The Garden states the three-manifold result. Aschenbrenner, Friedl and Wilton give the compact core, residual finiteness and decision results."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a three-manifold, possibly with boundary or noncompact, the word problem of the fundamental group at any basepoint is decidable for every finite generating tuple.",
+          "title": "Solvable word problem for finitely generated three-manifold groups",
+          "value": "A finitely generated fundamental group in dimension three cannot supply the example sought in dimension four."
+        },
+        "zh": {
+          "statement": "对任意三维流形和其中任一基点，若基本群有有限生成元组，则对每个这样的生成元组，字问题都可判定。流形可以带边，也可以非紧。",
+          "title": "有限生成三维流形群的字问题可解",
+          "value": "三维流形的有限生成基本群无法提供四维主问所需的例子。"
+        }
+      }
+    }
+  }
 }
